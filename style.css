@@ -1,0 +1,123 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: lightgray;
+}
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}   
+h1 {
+    text-align: center;
+    color: blue;
+}
+
+.expense-form {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    font-size: 10px;
+    border-radius: 4px;
+}
+
+button {
+    padding: 10px;
+    font-size: 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    color: white;
+}
+
+#add-expense {
+    background-color: blue;
+    color: white;
+}
+
+#expense-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.expense-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    background-color: #f9f9f9;
+}
+
+.expense-info {
+    display: flex;
+    gap: 15px;
+    flex: 1;
+}
+
+.expense-description,
+.expense-amount {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: white;
+    font-size: 14px;
+}
+
+.expense-actions {
+    display: flex;
+    gap: 10px;
+    margin-left: 15px;
+}
+
+.edit-expense,
+.delete-expense {
+    padding: 8px 15px;
+    font-size: 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    color: white;
+}
+
+.edit-expense {
+    background-color: orange;
+}
+
+.delete-expense {
+    background-color: red;
+}
+
+#add-expense:hover {
+    background-color: darkblue;
+}
+
+#modify-expense:hover {
+    background-color: darkgreen;
+}
+
+#expense-list {
+    list-style-type: none;
+    padding: 0;
+}
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    background-color: #eceef5;
+    border-radius: 4px;
+}
